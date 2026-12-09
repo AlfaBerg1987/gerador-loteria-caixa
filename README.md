@@ -16,5 +16,5 @@ Disponível para os seguintes navegadores:
 4º faça login na sua conta e abra a extensão e escolha a modalidade ex: lotofácil e siga os passos do <b>gerador.</b>
 
 
-<img width="547" height="747" alt="gerado" src="https://github.com/user-attachments/assets/ae4d9c29-7dff-43aa-9535-21dedc1ac88f" />
+<img width="410" height="560" alt="gerado" src="https://github.com/user-attachments/assets/ae4d9c29-7dff-43aa-9535-21dedc1ac88f" />
 
