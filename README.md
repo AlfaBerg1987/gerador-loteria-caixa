@@ -13,7 +13,8 @@ Disponível para os seguintes navegadores:
 
 3 Cliquem em CARREGAR SEM COMPACTAÇÃO procure pela pasta loteria_ext com os arquivos e clique em selecionar pasta pronto a extensão já esta instalada. 
 
-4º faça login na sua conta e abra a extensão e escolha a modalidade ex: lotofácil e siga os passos do gerador.
+4º faça login na sua conta e abra a extensão e escolha a modalidade ex: lotofácil e siga os passos do <b>gerador.</b>
 
 
+<img width="547" height="747" alt="gerado" src="https://github.com/user-attachments/assets/ae4d9c29-7dff-43aa-9535-21dedc1ac88f" />
 
