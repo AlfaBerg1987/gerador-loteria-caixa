@@ -7,11 +7,11 @@ Disponível para os seguintes navegadores:
 • Brave, Opera e Vivaldi
 
 
-1º Faça o download do arquivo loteria_ext.zip e descompacte.
+1º Faça o download do arquivo <b>loteria_ext.zip</b> e descompacte.
 
-2º Abra seu navegador e digite na pesquisa chrome://extensions/ e aperte enter.
+2º Abra seu navegador e digite na pesquisa <b>chrome://extensions/</b> e aperte enter.
 
-3 Cliquem em CARREGAR SEM COMPACTAÇÃO procure pela pasta loteria_ext com os arquivos e clique em selecionar pasta pronto a extensão já esta instalada. 
+3 Cliquem em CARREGAR SEM COMPACTAÇÃO procure pela pasta <b>loteria_ext</b> com os arquivos e clique em selecionar pasta pronto a extensão já esta instalada. 
 
 4º faça login na sua conta e abra a extensão e escolha a modalidade ex: lotofácil e siga os passos do <b>gerador.</b>
 
