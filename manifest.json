@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Preenchedor Loterias Caixa",
+  "version": "1.0",
+  "description": "Preenche jogos automaticamente no portal Loterias Online.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
